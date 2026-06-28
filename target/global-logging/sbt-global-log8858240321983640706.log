@@ -1,0 +1,16 @@
+[debug] > Exec(sbtStashOnFailure, None, None)
+[debug] > Exec(sbtMapExec 17 __b01086c3-62e2-4fed-89fc-40d3cbc63cb8, None, None)
+[debug] > Exec(bspBuildTargetCompile , Some(__b01086c3-62e2-4fed-89fc-40d3cbc63cb8), Some(CommandSource(network-1)))
+[debug] jsonRpcNotify: JsonRpcNotificationMessage(2.0, build/logMessage, {"type":4,"message":"Processing buildTarget/compile"})
+[debug] Evaluating tasks: bspBuildTargetCompile
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[debug] Forcing garbage collection...
+[success] Total time: 0 s, completed Jun 28, 2026, 8:05:24 PM
+[debug] > Exec(sbtCompleteExec 17, None, None)
+[debug] > Exec(resumeFromFailure, None, None)
+[debug] > Exec(sbtPopOnFailure, None, None)
+[debug] > Exec(sbtReportResult 17, Some(17), Some(CommandSource(network-1)))
+[debug] unmatched Processing event for requestId Some(17): None
+[debug] unmatched json response for requestId Some(17): {"status":"Done","channelName":"network-1","execId":"17","commandQueue":["shell"],"exitCode":0}
+[debug] > Exec(shell, None, None)
+[debug] Forcing garbage collection...
