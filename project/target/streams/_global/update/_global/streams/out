@@ -1,3 +1,9 @@
-[debug] not up to date. inChanged = true, force = false
-[debug] Updating ProjectRef(uri("file:/D:/dev/demoyoutrack/project/"), "demoyoutrack-build")...
-[debug] Done updating ProjectRef(uri("file:/D:/dev/demoyoutrack/project/"), "demoyoutrack-build")
+[0m[[0m[0mdebug[0m] [0m[0mnot up to date. inChanged = true, force = false[0m
+[0m[[0m[0mdebug[0m] [0m[0mUpdating ProjectRef(uri("file:/Users/thanawat/Documents/GitHub/demoyoutrack/project/"), "demoyoutrack-build")...[0m
+[0m[[0m[0minfo[0m] [0m[0mUpdating demoyoutrack-build[0m
+[0m[[0m[0minfo[0m] [0m[0mResolved demoyoutrack-build dependencies[0m
+[0m[[0m[0minfo[0m] [0m[0mUpdating demoyoutrack-build[0m
+[0m[[0m[0minfo[0m] [0m[0mResolved demoyoutrack-build dependencies[0m
+[0m[[0m[0minfo[0m] [0m[0mFetching artifacts of demoyoutrack-build[0m
+[0m[[0m[0minfo[0m] [0m[0mFetched artifacts of demoyoutrack-build[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone updating ProjectRef(uri("file:/Users/thanawat/Documents/GitHub/demoyoutrack/project/"), "demoyoutrack-build")[0m
